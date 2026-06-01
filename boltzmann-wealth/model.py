@@ -7,11 +7,11 @@ from mesa.discrete_space import OrthogonalVonNeumannGrid, CellCollection
 class MoneyModel(Model):
     """A model with some number of agents."""
 
-    def __init__(self, n, size, seed=None):
+    def __init__(self, n, size, seed=None,capacity=None):
         super().__init__()
         self.num_agents = n
         dim = (size, size)
-        self.grid = OrthogonalVonNeumannGrid(dim,torus=True,random=self.random,capacity=None)
+        self.grid = OrthogonalVonNeumannGrid(dim,torus=True,random=self.random,capacity=capacity)
 
         for _ in range(self.num_agents):
             MoneyAgent(model=self, cell=self.select_random_cell_with_capacity())

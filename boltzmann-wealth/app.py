@@ -37,9 +37,16 @@ model_params = {
         "min": 10,
         "max": 100,
         "step": 1,
+    },
+    "capacity": {
+        "type": "SliderInt",
+        "value": 5,
+        "label": "Maximum agents per cell:",
+        "min": 1,
+        "max": 20,
+        "step": 1,
     }
 }
-
 
 # Create initial model instance
 money_model = MoneyModel(n=50, size=10)  # keyword arguments

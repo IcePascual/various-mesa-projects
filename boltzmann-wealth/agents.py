@@ -13,9 +13,9 @@ class MoneyAgent(CellAgent):
         self.cell = cell
 
     def move(self):
-        next_cell = self.cell.neighborhood.select(lambda cell: not cell.is_full).select_random_cell()
-        if next_cell:
-            self.cell = next_cell
+        available_cells = self.cell.neighborhood.select(lambda cell: not cell.is_full)
+        if available_cells:
+            self.cell = self.random.choice(list(available_cells))
 
     def give_money(self):
         cellmates = [a for a in self.cell.agents if a is not self]
