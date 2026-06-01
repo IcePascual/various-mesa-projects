@@ -53,7 +53,3 @@ This should launch the Solara interface and display:
 - The grid is toroidal, meaning agents leaving one edge reappear on the opposite edge.
 - The model uses a Von Neumann neighborhood for movement.
 - Wealth exchange is local: agents can only give money to other agents in the same cell.
-
-## License
-
-Use this project for learning and experimentation. Adjust as needed for your own Mesa simulations.
